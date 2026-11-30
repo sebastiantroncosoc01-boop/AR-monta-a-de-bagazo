@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 200,
+    "left": 0,
+    "width": 900,
+    "height": 1200,
+    "isRotated": false,
+    "originalWidth": 900,
+    "originalHeight": 1600
+  },
+  "imagePath": "image-targets/Pfardo_luminance.jpg",
+  "metadata": null,
+  "name": "Pfardo",
+  "resources": {
+    "originalImage": "Pfardo_original.jpg",
+    "croppedImage": "Pfardo_cropped.jpg",
+    "thumbnailImage": "Pfardo_thumbnail.jpg",
+    "luminanceImage": "Pfardo_luminance.jpg"
+  },
+  "created": 1795469437977,
+  "updated": 1795469437977
+}

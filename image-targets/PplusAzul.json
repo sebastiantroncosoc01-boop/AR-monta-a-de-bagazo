@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 288,
+    "width": 740,
+    "height": 986,
+    "isRotated": false,
+    "originalWidth": 1280,
+    "originalHeight": 986
+  },
+  "imagePath": "image-targets/PplusAzul_luminance.jpg",
+  "metadata": null,
+  "name": "PplusAzul",
+  "resources": {
+    "originalImage": "PplusAzul_original.jpg",
+    "croppedImage": "PplusAzul_cropped.jpg",
+    "thumbnailImage": "PplusAzul_thumbnail.jpg",
+    "luminanceImage": "PplusAzul_luminance.jpg"
+  },
+  "created": 1796055161100,
+  "updated": 1796055188386
+}
