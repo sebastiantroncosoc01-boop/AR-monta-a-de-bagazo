@@ -1,19 +1,24 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Experiencia AR - Industrial</title><meta itemprop="name" content="Experiencia AR - Industrial"><meta name="twitter:title" content="Experiencia AR - Industrial"><meta property="og:title" content="Experiencia AR - Industrial"><meta property="og:site_name" content="Experiencia AR - Industrial"><meta name="description" content="Visualización industrial en Realidad Aumentada."><meta itemprop="description" content="Visualización industrial en Realidad Aumentada."><meta property="og:description" content="Visualización industrial en Realidad Aumentada."><meta name="twitter:description" content="Visualización industrial en Realidad Aumentada."><script crossorigin="anonymous" src="./external/runtime/runtime.js"></script><script crossorigin="anonymous" src="./external/xr/xr.js" async="true" data-preload-chunks="face, slam"></script></head><body><style>.btn-volver-catalogo {
-      position: fixed;
-      top: 16px;
-      right: 16px;
-      z-index: 99999;
-      padding: 10px 16px;
-      background: #1f2328;
-      color: #ffffff;
-      border: 2px solid #f2b705;
-      border-radius: 8px;
-      font-family: sans-serif;
-      font-size: 14px;
-      font-weight: bold;
-      cursor: pointer;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-    }</style><button class="btn-volver-catalogo" onclick="window.location.href='index.html'">← Catálogo 3D</button><script>const textosEspanol = [
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Experiencia AR - Industrial</title>
+  <meta itemprop="name" content="Experiencia AR - Industrial">
+  <meta name="twitter:title" content="Experiencia AR - Industrial">
+  <meta property="og:title" content="Experiencia AR - Industrial">
+  <meta property="og:site_name" content="Experiencia AR - Industrial">
+  <meta name="description" content="Visualización industrial en Realidad Aumentada.">
+  <meta itemprop="description" content="Visualización industrial en Realidad Aumentada.">
+  <meta property="og:description" content="Visualización industrial en Realidad Aumentada.">
+  <meta name="twitter:description" content="Visualización industrial en Realidad Aumentada.">
+  <script crossorigin="anonymous" src="./external/runtime/runtime.js"></script>
+  <script crossorigin="anonymous" src="./external/xr/xr.js" async="true" data-preload-chunks="face, slam"></script>
+</head>
+<body>
+
+  <script>
+    const textosEspanol = [
       {en: /ar requires access to device motion sensors/i, es: 'La experiencia AR requiere acceso a los sensores de movimiento de tu dispositivo.'},
       {en: /tap to grant camera access/i, es: 'Toca para permitir el acceso a la cámara y visualizar las máquinas en AR'},
       {en: /allow camera access/i, es: 'Permite el acceso a la cámara para iniciar la experiencia AR'},
@@ -86,4 +91,9 @@
       return shadow;
     };
 
-    observarRaiz(document.documentElement);</script><script src="bundle.js"></script></body></html>
+    observarRaiz(document.documentElement);
+  </script>
+
+  <script src="bundle.js"></script>
+</body>
+</html>
